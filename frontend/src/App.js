@@ -6,6 +6,7 @@ import AnalysisPage from './components/AnalysisPage';
 import ChartsPage from './components/ChartsPage';
 import UploadPage from './components/UploadPage';
 import Navbar from './components/Navbar';
+import { Toaster } from './components/ui/toaster';
 
 function App() {
   const [financialData, setFinancialData] = useState(null);
