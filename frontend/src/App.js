@@ -23,6 +23,7 @@ function App() {
             <Route path="/charts" element={<ChartsPage financialData={financialData} />} />
           </Routes>
         </div>
+        <Toaster />
       </BrowserRouter>
     </div>
   );
