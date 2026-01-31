@@ -1,0 +1,32 @@
+Date,Account,Description,Debit,Credit,Balance
+2023-01-01,1000 - Cash,Opening Balance,,10000,10000
+2023-01-02,4000 - Sales Revenue,Sale of goods,,5000,15000
+2023-01-03,5000 - Cost of Goods Sold,COGS,3000,,12000
+2023-01-04,2000 - Accounts Receivable,Customer payment,,2000,14000
+2023-01-05,6000 - Operating Expenses,Office supplies,500,,13500
+2023-01-06,1000 - Cash,Bank deposit,1000,,12500
+2023-01-07,4000 - Sales Revenue,Sale of services,,3000,15500
+2023-01-08,5000 - Cost of Goods Sold,COGS,1500,,14000
+2023-01-09,2000 - Accounts Receivable,Customer payment,,1500,15500
+2023-01-10,6000 - Operating Expenses,Utilities,800,,14700
+2023-01-11,3000 - Inventory,Purchase of inventory,2000,,12700
+2023-01-12,1000 - Cash,Cash withdrawal,500,,12200
+2023-01-13,4000 - Sales Revenue,Sale of goods,,4000,16200
+2023-01-14,5000 - Cost of Goods Sold,COGS,2000,,14200
+2023-01-15,2000 - Accounts Receivable,Customer payment,,2500,16700
+2023-01-16,6000 - Operating Expenses,Salaries,3000,,13700
+2023-01-17,7000 - Other Income,Interest income,,200,13900
+2023-01-18,1000 - Cash,ATM withdrawal,300,,13600
+2023-01-19,4000 - Sales Revenue,Sale of services,,3500,17100
+2023-01-20,5000 - Cost of Goods Sold,COGS,1750,,15350
+2023-01-21,2000 - Accounts Receivable,Customer payment,,1800,17150
+2023-01-22,6000 - Operating Expenses,Rent,1200,,15950
+2023-01-23,3000 - Inventory,Purchase of inventory,1500,,14450
+2023-01-24,1000 - Cash,Cash deposit,800,,13650
+2023-01-25,4000 - Sales Revenue,Sale of goods,,4500,18150
+2023-01-26,5000 - Cost of Goods Sold,COGS,2250,,15900
+2023-01-27,2000 - Accounts Receivable,Customer payment,,2200,18100
+2023-01-28,6000 - Operating Expenses,Marketing,1000,,17100
+2023-01-29,7000 - Other Income,Dividend income,,150,17250
+2023-01-30,1000 - Cash,Cash withdrawal,400,,16850
+2023-01-31,4000 - Sales Revenue,Sale of services,,3200,20050
